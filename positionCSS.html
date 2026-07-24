@@ -1,0 +1,76 @@
+<html>
+
+<head>
+    <title>posision CSS</title>
+    <link rel="stylesheet" type="text/css" href="stylePosition.css">
+</head>
+
+<body>
+    <h2>Posision: static;</h2>
+
+    <p>Position static digunakan untuk mengatur element menjadi statis secara default.
+        Elemen akan mengikuti posisi normal secara default,
+        elemen tidak dipengaruhi oleh properti seperti top, bottom, left dan right.:</p>
+
+    <div class="static">
+        elemen ini diatur dengan elemen static
+    </div>
+    <br><br><br><br>
+    <h2>Posision: relative;</h2>
+
+    <p>Sebuah element HTML yang menggunakan position relative akan terletak pada posisi normal.
+        Mengatur properti atas, kanan, bawah, dan kiri dari elemen yang diposisikan dengan "relatif"
+        akan membuatnya jauh dari posisi normalnya.
+        Konten lain tidak akan disesuaikan agar sesuai dengan celah yang ditinggalkan oleh elemen tersebut.:</p>
+    <div class="relative">
+        elemen ini diatur dengan posisi : relative
+    </div>
+    <br><br><br>
+    <h2>posision : fixed;</h2>
+    <p>Sebuah element HTML yang di setting dengan position fixed akan memiliki sifat tetap,
+        tanpa ada perubahan bahkan jika halaman website di scroll..
+        Berlaku pengaturan left, bottom, top dan right pada position fixed:</p>
+    <div class="fixed">
+        Elemen ini diatur menggunakan posisi: fixed;
+    </div>
+
+    <br><br><br>
+    <br><br><br>
+    <br><br><br>
+    <br><br><br>
+
+    <h2>posision : absolute;</h2>
+    <p>Element HTML yang menggunakan position absolute akan diposisikan relatif dengan
+        element lain yang mendahuluinya yang terdekat,
+        bukan relatif terhadap layar secara normal.:</p>
+
+    <div class="relativel">Elemen ini diatur menggunakan posisi: relative;
+        <div class="absolute">Elemen ini diatur menggunakan posisi: absolute;</div>
+    </div>
+
+    <br><br><br>
+    <br><br><br>
+
+    <h2>posision : sticky;<h2>
+            <p>cobalah untuk <b>scroll</b> untuk mengetahui bagaimana posisi sticky bekerja</p>
+            <p>Catatan : EI/Edge 15 dan versi yang lebih tidak mendukung sticky</p>
+
+            <div class="sticky">hola aku adalah sticky!</div>
+
+            <div style="padding-bottom: 200px;">
+                <p>Dalam contih ini, elemen sticky menempel pada pisisi paling atas halaman (top;8),
+                    ketika mencapai posisi scroll</p>
+                <p>Cobalah untuk melakukan scroll..</p>
+                <p>Cobalah untuk melakukan scroll.. Lorem ipsum dolor sit amet, <br> illum definitiones no quo, maluisset
+                    concludaturque et eum, <br> altera fabulas ut quo. Atqui causae gloriatur ius te, <br> id agam omnis evertitur
+                    eum. Affert laboramus repudiandae nec et. Inciderint efficiantur his ad. Eum no molestiae
+                    voluptatibus.</p>
+                <p>Cobalah untuk melakukan scroll.. Lorem ipsum dolor sit amet, illum definitiones no quo, maluisset
+                    concludaturque et eum, altera fabulas ut quo. Atqui causae gloriatur ius te, id agam omnis evertitur
+                    eum. Affert laboramus repudiandae nec et. Inciderint efficiantur his ad. Eum no molestiae
+                    voluptatibus.</p>
+            </div>
+
+</body>
+
+</html>
